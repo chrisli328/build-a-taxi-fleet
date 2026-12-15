@@ -1,10 +1,12 @@
 # Build a Taxi Fleet
 
-A web vertical slice of an idle taxi fleet game. Pick a real city, drag from a car to a waiting rider to send it, buy more cars, open your HQ to hire drivers who keep working on their own, and unlock new districts.
+An idle taxi fleet game on a real New York map. Drag your boss car to a rider to start, then every new taxi you buy drives itself after its first ride. Level up districts, add cars, hire a dispatcher, open the next district and keep the money coming in, even while you are away.
 
 Play: https://chrisli328.github.io/build-a-taxi-fleet/
 
-Video (58 s): https://chrisli328.github.io/build-a-taxi-fleet/video/
+The first web slice (2026-10-31, pick a city, drag every ride by hand): https://chrisli328.github.io/build-a-taxi-fleet/v1/
+
+Video of that first slice (58 s): https://chrisli328.github.io/build-a-taxi-fleet/video/
 
 Best in landscape. Works with mouse or touch.
 
